@@ -3,6 +3,11 @@
 This logger is tied up on the laravel model. This will insert logs on database once you call log($action,$user_id=null) function.
 It will use the user_id on either authenticated users using Laravel Auth or defined $user_id. If you choose to leave the $user_id blank. It will check if the user is authenticated or else it will throw an exception.
 
+## **Requirements**
+
+* Laravel 5+
+* PHP 5.4+
+
 ## **Installation**
 
 composer require deeptruth/phpauditlogger

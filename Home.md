@@ -1,6 +1,6 @@
 # **Welcome to Laravel Audit Trail Logger**
 
-This logger tied up on the laravel model.
+This logger is tied up on the laravel model.
 
 
 ### **publish all configurations and migrations**

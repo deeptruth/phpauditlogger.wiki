@@ -24,6 +24,7 @@ use AuditLogTrait;
 Ex.
 
 use Deeptruth\PhpAuditLogger\Traits\AuditLogTrait;
+
 class User extends Authenticatable
 {
 	use AuditLogTrait;

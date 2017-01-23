@@ -1,11 +1,15 @@
+# **Welcome to Laravel Audit Trail Logger**
 
-//publish all configurations and migrations
+This logger tied up on the laravel model.
+
+
+### **publish all configurations and migrations**
 php artisan vendor:publish --provider="Deeptruth\PhpAuditLogger\AuditLogServiceProvider"
 
-//require Logger trait in model
+### **require Logger trait in model**
 use Deeptruth\PhpAuditLogger\Traits\AuditLogTrait;
 
-//Use inside the model
+### **Use inside the model**
 use AuditLogTrait;
 
 Ex.
@@ -34,11 +38,11 @@ class User extends Authenticatable
 	];
 }
 
-//Example usage of logger with session
+### **Example usage of logger with session**
 
 $user = User::find(3);
 
 $user->log("This is a test log");
 
-//Example usage of logger without session
+### **Example usage of logger without session**
 $user->log("This is a test log",3);

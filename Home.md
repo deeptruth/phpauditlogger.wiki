@@ -2,14 +2,21 @@
 
 This logger is tied up on the laravel model.
 
+### **Add the following service provider in config/app.php providers**
 
-### **publish all configurations and migrations**
+Deeptruth\PhpAuditLogger\AuditLogServiceProvider::class
+
+### **Add the following service provider in config/app.php alias**
+
+'AuditLog' => Deeptruth\PhpAuditLogger\Facade\AuditLog::class
+
+### **Publish all configurations and migrations**
 php artisan vendor:publish --provider="Deeptruth\PhpAuditLogger\AuditLogServiceProvider"
 
-### **require Logger trait in model**
+### **Require Logger trait in model**
 use Deeptruth\PhpAuditLogger\Traits\AuditLogTrait;
 
-### **Use inside the model**
+### **Use trait inside the model**
 use AuditLogTrait;
 
 Ex.

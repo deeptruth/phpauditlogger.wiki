@@ -55,11 +55,11 @@ class User extends Authenticatable
 	];
 }
 
-### **Example usage of logger with session**
+### **Example usage of logger using laravel Auth session**
 
 $user = User::find(3);
 
 $user->log("This is a test log");
 
-### **Example usage of logger without session**
+### **Example usage of logger without using laravel Auth session**
 $user->log("This is a test log",3);

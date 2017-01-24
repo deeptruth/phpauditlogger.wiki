@@ -75,6 +75,7 @@ $user->log("This is a test log",3);
 ### **Example usage of logger with old and new value on updating records**
 
 Place this code before calling save() method of model
+
 $user->log_old_new_value = true;
 
 Ex.

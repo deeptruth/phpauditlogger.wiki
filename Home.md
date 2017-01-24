@@ -25,6 +25,9 @@ Deeptruth\PhpAuditLogger\AuditLogServiceProvider::class
 ### **Publish all configurations and migrations**
 php artisan vendor:publish --provider="Deeptruth\PhpAuditLogger\AuditLogServiceProvider"
 
+### **Migrate database**
+php artisan migrate
+
 ### **Require Logger trait in model**
 use Deeptruth\PhpAuditLogger\Traits\AuditLogTrait;
 

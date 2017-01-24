@@ -71,3 +71,22 @@ $user->log("This is a test log");
 
 ### **Example usage of logger without using laravel Auth session**
 $user->log("This is a test log",3);
+
+### **Example usage of logger with old and new value on updating records**
+
+Place this code before calling save() method of model
+$user->log_old_new_value = true;
+
+Ex.
+
+        user = User::find(1);
+	$user->name = "Aaron Tolentino";
+	$user->email = "aarontolentino123". rand(123123123,123123) ."@gmail.com";
+	$user->password = bcrypt("NWP@ssw0rd");
+
+	**$user->log_old_new_value = true;**
+
+	$user->save();
+
+	$user->log("Update User");
+

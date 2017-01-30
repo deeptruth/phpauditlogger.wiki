@@ -85,7 +85,7 @@ Ex.
 
 	$user->log("Update User");
 
-## **Example using method that returns non model. You can instantiate auditlogger manual and use its function **
+## **Example using method that returns non model. You can instantiate auditlogger manual and use its function**
 
 $log = new AuditLog();
 $log->id = 1;

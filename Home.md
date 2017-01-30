@@ -88,7 +88,11 @@ Ex.
 ### **Example using method that returns non model. You can instantiate auditlogger manually and use its function**
 
 $log = new AuditLog();
+
 $log->id = 1;
+
 $log->old_value = "test";
+
 $log->new_value = "test2";
+
 $log->log("Updatetest",2); //first parameter is the description, 2nd parameter is the user id. Leave the second parameter if you use the laravel Auth.

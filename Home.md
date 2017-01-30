@@ -31,7 +31,7 @@ php artisan migrate
 ### **Require Logger trait in model**
 use Deeptruth\PhpAuditLogger\Traits\AuditLogTrait;
 
-## **Usage**
+## **Example using Model**
 
 ### **Use trait inside the model**
 use AuditLogTrait;
@@ -72,12 +72,6 @@ $user->log("This is a test log");
 ### **Example usage of logger without using laravel Auth session**
 $user->log("This is a test log",3);
 
-### **Example usage of logger with old and new value on updating records**
-
-Place this code before calling save() method of model
-
-$user->log_old_new_value = true;
-
 Ex.
 
         user = User::find(1);
@@ -91,3 +85,10 @@ Ex.
 
 	$user->log("Update User");
 
+## **Example using method that returns non model. You can instantiate auditlogger manual and use its function **
+
+$log = new AuditLog();
+$log->id = 1;
+$log->old_value = "test";
+$log->new_value = "test2";
+$log->log("Updatetest",2); //first parameter is the description, 2nd parameter is the user id. Leave the second parameter if you use the laravel Auth.

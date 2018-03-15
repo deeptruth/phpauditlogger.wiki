@@ -77,7 +77,7 @@ Ex.
         user = User::find(1);
 	$user->name = "Aaron Tolentino";
 	$user->email = "aarontolentino123". rand(123123123,123123) ."@gmail.com";
-	$user->password = bcrypt("NWP@ssw0rd");
+	$user->password = bcrypt("P@ssw0rd");
 
 	**$user->log_old_new_value = true;**
 
